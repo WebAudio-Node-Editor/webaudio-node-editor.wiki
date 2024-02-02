@@ -6,4 +6,5 @@ For Windows, I followed [these steps](https://www.reddit.com/r/node/comments/12b
 `git clone https://github.com/WebAudio-Node-Editor/webaudio-node-editor`
 ### 2. Navigate into the repo's root directory, then run `npm install`.
 `cd webaudio-node-editor`
+
 `npm install`
