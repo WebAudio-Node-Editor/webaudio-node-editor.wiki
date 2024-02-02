@@ -1,3 +1,4 @@
 The following steps were tested on a computer running Windows 11. Note that the webapp is only confirmed to work for Google Chrome.
 
 ### 0. Install [Node](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) through whatever method you prefer.
+For Windows, I used [nvm](https://github.com/coreybutler/nvm-windows/releases).
