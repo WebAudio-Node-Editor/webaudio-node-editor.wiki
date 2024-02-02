@@ -9,4 +9,7 @@ For Windows, I followed [these steps](https://www.reddit.com/r/node/comments/12b
 
 `npm install`
 
-Note that `npm install` will take a while to run if you've never used any of the packages in this project before or if this is your first time using npm.
+Note that `npm install` will take a while to run if you've never used any of the packages in this project before or if this is your first time using npm. You will get a bunch of warnings about vulnerabilities and stuff but it should be ok to ignore it (though maybe we can fix this later).
+### 3. Test if the project is working by running `npm start`. 
+A new tab in your browser should open at `localhost:3000` (if it doesn't, then open one yourself). After a minute or so, the project webpage should appear.
+![image](https://github.com/WebAudio-Node-Editor/webaudio-node-editor/assets/55116848/d144042a-d0c0-46af-a2e0-14a93d04d1a3)
