@@ -2,3 +2,8 @@ The following steps were tested on a computer running Windows 11. Note that the 
 
 ### 0. Install [Node](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) through whatever method you prefer.
 For Windows, I followed [these steps](https://www.reddit.com/r/node/comments/12bo3vz/howto_install_nodejs_on_windows_the_recommended/).
+### 1. Clone this repo.
+`git clone https://github.com/WebAudio-Node-Editor/webaudio-node-editor`
+### 2. Navigate into the repo's root directory, then run `npm install`.
+`cd webaudio-node-editor`
+`npm install`
