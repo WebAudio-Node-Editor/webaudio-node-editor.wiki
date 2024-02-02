@@ -1,0 +1,1 @@
+Reading through this guide should give you a rough sense of how Rete and this project work under the hood.
