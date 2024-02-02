@@ -27,4 +27,4 @@ Without this step, you will not be able to create an instance of the node in the
 After these steps, you should now be able to use the context menu in the webapp to create and use your node. You may need to adjust the width and height of your node in the original file for the node.
 
 ### 6. (Optional) Create an example using your node.
-See the example creation tutorial.
+See the [example creation tutorial](https://github.com/WebAudio-Node-Editor/webaudio-node-editor/wiki/How-to-create-an-example).
