@@ -19,7 +19,7 @@ Follow the pattern of the other nodes already there. Just call the constructor o
 
 Source nodes are generally the "starting point" of an audio signal, processor nodes act on a signal input and modify it, input nodes work with user input, and output nodes are the endpoints of your signal.
 
-### 5. Add the new node to the context menu.
+### 5. Add the new node to the context menu in `src/rete/default.tsx`.
 Without this step, you will not be able to create an instance of the node in the editor. This step should be fairly easy to figure out.
 
 ![image](https://github.com/WebAudio-Node-Editor/webaudio-node-editor/assets/55116848/f3c3304a-db78-4b03-8922-5646f2c0d93b)
