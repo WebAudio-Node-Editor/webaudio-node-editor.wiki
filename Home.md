@@ -7,3 +7,7 @@ To get started, check out the [setup guide](https://github.com/WebAudio-Node-Edi
 ### What is this project?
 
 This is a node-based editor for WebAudio created using [Rete.js](https://retejs.org/), a Javascript framework for visual programming through node editors.
+
+### Deployment
+
+People with admin access to this repository (currently Mark Santolucito and Ryan Xu) may deploy the page by running `npm run deploy` from the root folder.
